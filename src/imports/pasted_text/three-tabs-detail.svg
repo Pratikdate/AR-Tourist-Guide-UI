@@ -1,0 +1,301 @@
+Timeline tab (what you called "clock") is the Time Travel feature — a scrubable historical slider that morphs the AR view of whatever you're looking at into how it appeared in different eras. It's not a clock. It's a time machine anchored to your location.
+Audio tab is a full ambient guide — narration that plays as you physically walk, adapts to what you're facing, and shows a live transcript with the current sentence highlighted. Like a podcast that knows where you are.
+Map tab is a site-specific explorer map — not Google Maps. A custom overhead layout of the heritage site showing all discoverable AR anchor points, your walking route, and clusters of nearby objects with lore attached.Vshow_widgetRequest{
+  `i_have_seen_read_me`: true,
+  `loading_messages`: [
+    `Drawing all three tab screens`,
+    `Placing content and labels`,
+    `Final polish`
+  ],
+  `title`: `three_tabs_detail`,
+  `widget_code`: `
+<svg width=\"100%\" viewBox=\"0 0 680 560\">
+  <defs>
+    <marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">
+      <path d=\"M2 1L8 5L2 9\" fill=\"none\" stroke=\"context-stroke\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>
+    </marker>
+  </defs>
+
+  <!-- ========= TAB 1: TIMELINE ========= -->
+  <rect x=\"20\" y=\"50\" width=\"185\" height=\"460\" rx=\"16\" fill=\"#100c1e\" stroke=\"#534ab7\" stroke-width=\"0.8\"/>
+
+  <!-- Status bar -->
+  <rect x=\"20\" y=\"50\" width=\"185\" height=\"24\" rx=\"16\" fill=\"#1a1430\"/>
+  <rect x=\"20\" y=\"62\" width=\"185\" height=\"12\" fill=\"#1a1430\"/>
+  <text x=\"112\" y=\"65\" text-anchor=\"middle\" font-size=\"8\" fill=\"#afa9ec\">Timeline</text>
+
+  <!-- Era label top -->
+  <rect x=\"46\" y=\"82\" width=\"134\" height=\"22\" rx=\"11\" fill=\"#534ab7\" opacity=\"0.3\"/>
+  <text x=\"113\" y=\"96\" text-anchor=\"middle\" font-size=\"9\" fill=\"#cebbf6\">Viewing: Mughal era · 1640 CE</text>
+
+  <!-- Ghost reconstruction zone -->
+  <rect x=\"36\" y=\"112\" width=\"154\" height=\"130\" rx=\"8\" fill=\"#1e1535\" stroke=\"#534ab7\" stroke-width=\"0.5\" stroke-dasharray=\"4 3\"/>
+
+  <!-- Ghosted structure shapes -->
+  <rect x=\"70\" y=\"125\" width=\"85\" height=\"90\" rx=\"4\" fill=\"#534ab7\" opacity=\"0.18\"/>
+  <rect x=\"82\" y=\"118\" width=\"60\" height=\"14\" rx=\"4\" fill=\"#534ab7\" opacity=\"0.25\"/>
+  <rect x=\"90\" y=\"115\" width=\"44\" height=\"10\" rx=\"4\" fill=\"#7f77dd\" opacity=\"0.2\"/>
+  <!-- arches suggestion -->
+  <path d=\"M76 215 Q92 195 108 215\" fill=\"none\" stroke=\"#afa9ec\" stroke-width=\"0.8\" opacity=\"0.5\"/>
+  <path d=\"M108 215 Q124 195 140 215\" fill=\"none\" stroke=\"#afa9ec\" stroke-width=\"0.8\" opacity=\"0.5\"/>
+  <text x=\"113\" y=\"240\" text-anchor=\"middle\" font-size=\"8\" fill=\"#7f77dd\">AR reconstruction</text>
+
+  <!-- Divider -->
+  <line x1=\"36\" y1=\"252\" x2=\"189\" y2=\"252\" stroke=\"#534ab7\" stroke-width=\"0.3\" opacity=\"0.5\"/>
+
+  <!-- Era quick picks -->
+  <text x=\"36\" y=\"268\" font-size=\"8\" fill=\"#afa9ec\">Jump to era</text>
+  <rect x=\"36\" y=\"274\" width=\"52\" height=\"18\" rx=\"9\" fill=\"#534ab7\" opacity=\"0.5\"/>
+  <text x=\"62\" y=\"286\" text-anchor=\"middle\" font-size=\"8\" fill=\"#cebbf6\">Present</text>
+  <rect x=\"94\" y=\"274\" width=\"42\" height=\"18\" rx=\"9\" fill=\"#26215c\" stroke=\"#534ab7\" stroke-width=\"0.5\"/>
+  <text x=\"115\" y=\"286\" text-anchor=\"middle\" font-size=\"8\" fill=\"#7f77dd\">1800s</text>
+  <rect x=\"142\" y=\"274\" width=\"42\" height=\"18\" rx=\"9\" fill=\"#26215c\" stroke=\"#534ab7\" stroke-width=\"0.5\"/>
+  <text x=\"163\" y=\"286\" text-anchor=\"middle\" font-size=\"8\" fill=\"#7f77dd\">1600s</text>
+
+  <!-- Timeline slider track -->
+  <text x=\"36\" y=\"316\" font-size=\"8\" fill=\"#7f77dd\">Historical period</text>
+  <rect x=\"36\" y=\"322\" width=\"154\" height=\"4\" rx=\"2\" fill=\"#26215c\"/>
+  <rect x=\"36\" y=\"322\" width=\"60\" height=\"4\" rx=\"2\" fill=\"#534ab7\"/>
+  <circle cx=\"96\" cy=\"324\" r=\"7\" fill=\"#7f77dd\" stroke=\"#cebbf6\" stroke-width=\"1\"/>
+
+  <!-- Era tick marks -->
+  <line x1=\"36\" y1=\"334\" x2=\"36\" y2=\"340\" stroke=\"#534ab7\" stroke-width=\"0.5\"/>
+  <text x=\"36\" y=\"348\" text-anchor=\"middle\" font-size=\"7\" fill=\"#534ab7\">2024</text>
+  <line x1=\"96\" y1=\"334\" x2=\"96\" y2=\"340\" stroke=\"#7f77dd\" stroke-width=\"0.5\"/>
+  <text x=\"96\" y=\"348\" text-anchor=\"middle\" font-size=\"7\" fill=\"#7f77dd\">1640</text>
+  <line x1=\"156\" y1=\"334\" x2=\"156\" y2=\"340\" stroke=\"#534ab7\" stroke-width=\"0.5\"/>
+  <text x=\"190\" y=\"348\" text-anchor=\"middle\" font-size=\"7\" fill=\"#534ab7\">Ancient</text>
+
+  <!-- Info card below -->
+  <rect x=\"36\" y=\"358\" width=\"154\" height=\"86\" rx=\"8\" fill=\"#1a1430\" stroke=\"#534ab7\" stroke-width=\"0.4\"/>
+  <text x=\"46\" y=\"374\" font-size=\"9\" fill=\"#cebbf6\" font-weight=\"500\">What changed in 1640</text>
+  <text x=\"46\" y=\"389\" font-size=\"8\" fill=\"#7f77dd\">Original red sandstone arches</text>
+  <text x=\"46\" y=\"401\" font-size=\"8\" fill=\"#7f77dd\">stood 3m taller before the</text>
+  <text x=\"46\" y=\"413\" font-size=\"8\" fill=\"#7f77dd\">1857 partial demolition.</text>
+  <rect x=\"46\" y=\"422\" width=\"60\" height=\"14\" rx=\"7\" fill=\"#534ab7\" opacity=\"0.4\"/>
+  <text x=\"76\" y=\"432\" text-anchor=\"middle\" font-size=\"7\" fill=\"#cebbf6\">Read full history</text>
+
+  <!-- Bottom tab bar -->
+  <rect x=\"20\" y=\"480\" width=\"185\" height=\"30\" rx=\"0\" fill=\"#100c1e\"/>
+  <rect x=\"20\" y=\"480\" width=\"185\" height=\"30\" rx=\"0\" style=\"border-radius:0 0 16px 16px\"/>
+  <circle cx=\"67\" cy=\"495\" r=\"3\" fill=\"#534ab7\"/>
+  <text x=\"67\" y=\"507\" text-anchor=\"middle\" font-size=\"7\" fill=\"#7f77dd\">Scan</text>
+  <circle cx=\"113\" cy=\"495\" r=\"3\" fill=\"#7f77dd\"/>
+  <text x=\"113\" y=\"507\" text-anchor=\"middle\" font-size=\"7\" fill=\"#cebbf6\">Timeline</text>
+  <circle cx=\"158\" cy=\"495\" r=\"3\" fill=\"#534ab7\"/>
+  <text x=\"158\" y=\"507\" text-anchor=\"middle\" font-size=\"7\" fill=\"#7f77dd\">Audio</text>
+
+  <text x=\"112\" y=\"44\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--color-text-primary)\" font-weight=\"500\">Timeline tab</text>
+
+  <!-- ========= TAB 2: AUDIO ========= -->
+  <rect x=\"248\" y=\"50\" width=\"185\" height=\"460\" rx=\"16\" fill=\"#0a1a14\" stroke=\"#1d9e75\" stroke-width=\"0.8\"/>
+
+  <rect x=\"248\" y=\"50\" width=\"185\" height=\"24\" rx=\"16\" fill=\"#0d2219\"/>
+  <rect x=\"248\" y=\"62\" width=\"185\" height=\"12\" fill=\"#0d2219\"/>
+  <text x=\"340\" y=\"65\" text-anchor=\"middle\" font-size=\"8\" fill=\"#5dcaa5\">Audio guide</text>
+
+  <!-- Now playing strip -->
+  <rect x=\"264\" y=\"82\" width=\"154\" height=\"36\" rx=\"8\" fill=\"#0d2219\" stroke=\"#1d9e75\" stroke-width=\"0.4\"/>
+  <text x=\"274\" y=\"96\" font-size=\"9\" fill=\"#9fe1cb\" font-weight=\"500\">Now narrating</text>
+  <text x=\"274\" y=\"109\" font-size=\"8\" fill=\"#5dcaa5\">Eastern Corridor — Stop 3 of 9</text>
+
+  <!-- Waveform bar -->
+  <rect x=\"264\" y=\"126\" width=\"154\" height=\"40\" rx=\"6\" fill=\"#0d2219\" stroke=\"#1d9e75\" stroke-width=\"0.3\"/>
+  <rect x=\"272\" y=\"137\" width=\"3\" height=\"18\" rx=\"1\" fill=\"#1d9e75\" opacity=\"0.4\"/>
+  <rect x=\"278\" y=\"133\" width=\"3\" height=\"26\" rx=\"1\" fill=\"#1d9e75\" opacity=\"0.6\"/>
+  <rect x=\"284\" y=\"139\" width=\"3\" height=\"14\" rx=\"1\" fill=\"#1d9e75\" opacity=\"0.4\"/>
+  <rect x=\"290\" y=\"131\" width=\"3\" height=\"30\" rx=\"1\" fill=\"#5dcaa5\" opacity=\"0.9\"/>
+  <rect x=\"296\" y=\"136\" width=\"3\" height=\"20\" rx=\"1\" fill=\"#1d9e75\" opacity=\"0.6\"/>
+  <rect x=\"302\" y=\"134\" width=\"3\" height=\"24\" rx=\"1\" fill=\"#5dcaa5\" opacity=\"0.8\"/>
+  <rect x=\"308\" y=\"140\" width=\"3\" height=\"12\" rx=\"1\" fill=\"#1d9e75\" opacity=\"0.4\"/>
+  <rect x=\"314\" y=\"132\" width=\"3\" height=\"28\" rx=\"1\" fill=\"#1d9e75\" opacity=\"0.5\"/>
+  <rect x=\"320\" y=\"138\" width=\"3\" height=\"16\" rx=\"1\" fill=\"#1d9e75\" opacity=\"0.4\"/>
+  <rect x=\"326\" y=\"130\" width=\"3\" height=\"32\" rx=\"1\" fill=\"#5dcaa5\" opacity=\"0.9\"/>
+  <rect x=\"332\" y=\"137\" width=\"3\" height=\"18\" rx=\"1\" fill=\"#1d9e75\" opacity=\"0.5\"/>
+  <rect x=\"338\" y=\"135\" width=\"3\" height=\"22\" rx=\"1\" fill=\"#1d9e75\" opacity=\"0.4\"/>
+  <rect x=\"344\" y=\"140\" width=\"3\" height=\"12\" rx=\"1\" fill=\"#1d9e75\" opacity=\"0.3\"/>
+  <rect x=\"350\" y=\"133\" width=\"3\" height=\"26\" rx=\"1\" fill=\"#1d9e75\" opacity=\"0.5\"/>
+  <rect x=\"356\" y=\"138\" width=\"3\" height=\"16\" rx=\"1\" fill=\"#1d9e75\" opacity=\"0.3\"/>
+  <rect x=\"362\" y=\"136\" width=\"3\" height=\"20\" rx=\"1\" fill=\"#5dcaa5\" opacity=\"0.7\"/>
+  <rect x=\"368\" y=\"139\" width=\"3\" height=\"14\" rx=\"1\" fill=\"#1d9e75\" opacity=\"0.3\"/>
+  <rect x=\"374\" y=\"131\" width=\"3\" height=\"28\" rx=\"1\" fill=\"#1d9e75\" opacity=\"0.4\"/>
+  <rect x=\"380\" y=\"142\" width=\"3\" height=\"8\" rx=\"1\" fill=\"#1d9e75\" opacity=\"0.2\"/>
+  <rect x=\"386\" y=\"134\" width=\"3\" height=\"24\" rx=\"1\" fill=\"#1d9e75\" opacity=\"0.4\"/>
+  <rect x=\"392\" y=\"140\" width=\"3\" height=\"12\" rx=\"1\" fill=\"#1d9e75\" opacity=\"0.3\"/>
+  <text x=\"409\" y=\"150\" text-anchor=\"end\" font-size=\"7\" fill=\"#5dcaa5\">1:24 / 4:10</text>
+
+  <!-- Playback controls -->
+  <rect x=\"290\" y=\"174\" width=\"24\" height=\"24\" rx=\"12\" fill=\"#0d2219\" stroke=\"#1d9e75\" stroke-width=\"0.5\"/>
+  <text x=\"302\" y=\"190\" text-anchor=\"middle\" font-size=\"11\" fill=\"#5dcaa5\">|◀</text>
+  <rect x=\"322\" y=\"170\" width=\"32\" height=\"32\" rx=\"16\" fill=\"#1d9e75\"/>
+  <text x=\"338\" y=\"190\" text-anchor=\"middle\" font-size=\"13\" fill=\"white\">⏸</text>
+  <rect x=\"362\" y=\"174\" width=\"24\" height=\"24\" rx=\"12\" fill=\"#0d2219\" stroke=\"#1d9e75\" stroke-width=\"0.5\"/>
+  <text x=\"374\" y=\"190\" text-anchor=\"middle\" font-size=\"11\" fill=\"#5dcaa5\">▶|</text>
+
+  <!-- Live transcript -->
+  <text x=\"264\" y=\"220\" font-size=\"8\" fill=\"#1d9e75\">Live transcript</text>
+  <rect x=\"264\" y=\"226\" width=\"154\" height=\"130\" rx=\"8\" fill=\"#0d2219\" stroke=\"#1d9e75\" stroke-width=\"0.3\"/>
+
+  <text x=\"272\" y=\"242\" font-size=\"8\" fill=\"#5dcaa5\" opacity=\"0.5\">...the garden was commissioned</text>
+  <text x=\"272\" y=\"254\" font-size=\"8\" fill=\"#5dcaa5\" opacity=\"0.5\">by Emperor Shah Jahan in 1632.</text>
+
+  <!-- Highlighted sentence -->
+  <rect x=\"268\" y=\"260\" width=\"146\" height=\"28\" rx=\"4\" fill=\"#1d9e75\" opacity=\"0.2\"/>
+  <rect x=\"265\" y=\"262\" width=\"3\" height=\"24\" rx=\"1\" fill=\"#5dcaa5\"/>
+  <text x=\"274\" y=\"274\" font-size=\"8\" fill=\"#9fe1cb\">The eastern pillars you see now</text>
+  <text x=\"274\" y=\"285\" font-size=\"8\" fill=\"#9fe1cb\">are original 17th century work.</text>
+
+  <text x=\"272\" y=\"302\" font-size=\"8\" fill=\"#5dcaa5\" opacity=\"0.5\">Notice the floral carvings at</text>
+  <text x=\"272\" y=\"314\" font-size=\"8\" fill=\"#5dcaa5\" opacity=\"0.5\">eye level — each one unique.</text>
+  <text x=\"272\" y=\"326\" font-size=\"8\" fill=\"#5dcaa5\" opacity=\"0.35\">Ahead, you'll pass through the...</text>
+  <text x=\"272\" y=\"350\" font-size=\"7\" fill=\"#1d9e75\">Swipe up for full transcript</text>
+
+  <!-- Language row -->
+  <rect x=\"264\" y=\"362\" width=\"154\" height=\"34\" rx=\"8\" fill=\"#0d2219\" stroke=\"#1d9e75\" stroke-width=\"0.3\"/>
+  <text x=\"274\" y=\"375\" font-size=\"8\" fill=\"#5dcaa5\">Language</text>
+  <rect x=\"296\" y=\"366\" width=\"36\" height=\"16\" rx=\"8\" fill=\"#1d9e75\" opacity=\"0.5\"/>
+  <text x=\"314\" y=\"377\" text-anchor=\"middle\" font-size=\"7\" fill=\"#9fe1cb\">EN</text>
+  <rect x=\"336\" y=\"366\" width=\"28\" height=\"16\" rx=\"8\" fill=\"#0d2219\" stroke=\"#1d9e75\" stroke-width=\"0.3\"/>
+  <text x=\"350\" y=\"377\" text-anchor=\"middle\" font-size=\"7\" fill=\"#5dcaa5\">HI</text>
+  <rect x=\"368\" y=\"366\" width=\"28\" height=\"16\" rx=\"8\" fill=\"#0d2219\" stroke=\"#1d9e75\" stroke-width=\"0.3\"/>
+  <text x=\"382\" y=\"377\" text-anchor=\"middle\" font-size=\"7\" fill=\"#5dcaa5\">FR</text>
+  <rect x=\"400\" y=\"366\" width=\"10\" height=\"16\" rx=\"4\" fill=\"#0d2219\" stroke=\"#1d9e75\" stroke-width=\"0.3\"/>
+  <text x=\"405\" y=\"377\" text-anchor=\"middle\" font-size=\"7\" fill=\"#5dcaa5\">+</text>
+
+  <!-- Speed + auto-advance -->
+  <rect x=\"264\" y=\"402\" width=\"74\" height=\"30\" rx=\"6\" fill=\"#0d2219\" stroke=\"#1d9e75\" stroke-width=\"0.3\"/>
+  <text x=\"274\" y=\"414\" font-size=\"7\" fill=\"#5dcaa5\">Speed</text>
+  <text x=\"274\" y=\"426\" font-size=\"9\" fill=\"#9fe1cb\" font-weight=\"500\">1.0x</text>
+  <rect x=\"344\" y=\"402\" width=\"74\" height=\"30\" rx=\"6\" fill=\"#0d2219\" stroke=\"#1d9e75\" stroke-width=\"0.3\"/>
+  <text x=\"354\" y=\"414\" font-size=\"7\" fill=\"#5dcaa5\">Auto-advance</text>
+  <text x=\"354\" y=\"426\" font-size=\"9\" fill=\"#9fe1cb\" font-weight=\"500\">On</text>
+
+  <!-- Walking prompt -->
+  <rect x=\"264\" y=\"440\" width=\"154\" height=\"24\" rx=\"8\" fill=\"#1d9e75\" opacity=\"0.15\" stroke=\"#1d9e75\" stroke-width=\"0.3\"/>
+  <text x=\"341\" y=\"455\" text-anchor=\"middle\" font-size=\"8\" fill=\"#5dcaa5\">Walk forward — next stop 40m</text>
+
+  <!-- Tab bar -->
+  <rect x=\"248\" y=\"480\" width=\"185\" height=\"30\" rx=\"0\" fill=\"#0a1a14\"/>
+  <rect x=\"248\" y=\"480\" width=\"185\" height=\"30\" rx=\"0\" style=\"border-radius:0 0 16px 16px\"/>
+  <circle cx=\"295\" cy=\"495\" r=\"3\" fill=\"#1d9e75\" opacity=\"0.5\"/>
+  <text x=\"295\" y=\"507\" text-anchor=\"middle\" font-size=\"7\" fill=\"#5dcaa5\">Scan</text>
+  <circle cx=\"340\" cy=\"495\" r=\"3\" fill=\"#5dcaa5\"/>
+  <text x=\"340\" y=\"507\" text-anchor=\"middle\" font-size=\"7\" fill=\"#9fe1cb\">Audio</text>
+  <circle cx=\"387\" cy=\"495\" r=\"3\" fill=\"#1d9e75\" opacity=\"0.5\"/>
+  <text x=\"387\" y=\"507\" text-anchor=\"middle\" font-size=\"7\" fill=\"#5dcaa5\">Map</text>
+
+  <text x=\"340\" y=\"44\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--color-text-primary)\" font-weight=\"500\">Audio tab</text>
+
+  <!-- ========= TAB 3: MAP ========= -->
+  <rect x=\"476\" y=\"50\" width=\"185\" height=\"460\" rx=\"16\" fill=\"#0a1420\" stroke=\"#185fa5\" stroke-width=\"0.8\"/>
+
+  <rect x=\"476\" y=\"50\" width=\"185\" height=\"24\" rx=\"16\" fill=\"#0c1c30\"/>
+  <rect x=\"476\" y=\"62\" width=\"185\" height=\"12\" fill=\"#0c1c30\"/>
+  <text x=\"568\" y=\"65\" text-anchor=\"middle\" font-size=\"8\" fill=\"#85b7eb\">Site map</text>
+
+  <!-- Map area -->
+  <rect x=\"484\" y=\"82\" width=\"160\" height=\"190\" rx=\"6\" fill=\"#0c1c30\" stroke=\"#185fa5\" stroke-width=\"0.4\"/>
+
+  <!-- Site boundary -->
+  <rect x=\"494\" y=\"92\" width=\"140\" height=\"170\" rx=\"4\" fill=\"#0f2540\" stroke=\"#185fa5\" stroke-width=\"0.5\" stroke-dasharray=\"5 3\"/>
+
+  <!-- Path lines on map -->
+  <path d=\"M514 230 L514 185 L555 185 L555 140 L595 140\" fill=\"none\" stroke=\"#378add\" stroke-width=\"1.2\" stroke-dasharray=\"4 2\" opacity=\"0.7\"/>
+
+  <!-- Buildings/zones -->
+  <rect x=\"500\" y=\"98\" width=\"50\" height=\"30\" rx=\"3\" fill=\"#185fa5\" opacity=\"0.4\"/>
+  <text x=\"525\" y=\"116\" text-anchor=\"middle\" font-size=\"6\" fill=\"#85b7eb\">Entrance</text>
+  <rect x=\"570\" y=\"98\" width=\"55\" height=\"35\" rx=\"3\" fill=\"#185fa5\" opacity=\"0.3\"/>
+  <text x=\"597\" y=\"118\" text-anchor=\"middle\" font-size=\"6\" fill=\"#85b7eb\">Main hall</text>
+  <rect x=\"565\" y=\"148\" width=\"60\" height=\"40\" rx=\"3\" fill=\"#0c447c\" opacity=\"0.5\"/>
+  <text x=\"595\" y=\"170\" text-anchor=\"middle\" font-size=\"6\" fill=\"#85b7eb\">Monument</text>
+  <rect x=\"495\" y=\"170\" width=\"45\" height=\"50\" rx=\"3\" fill=\"#185fa5\" opacity=\"0.25\"/>
+  <text x=\"517\" y=\"198\" text-anchor=\"middle\" font-size=\"6\" fill=\"#85b7eb\">Garden</text>
+
+  <!-- AR anchor dots on map -->
+  <circle cx=\"525\" cy=\"108\" r=\"4\" fill=\"#378add\"/>
+  <circle cx=\"597\" cy=\"112\" r=\"4\" fill=\"#378add\"/>
+  <circle cx=\"595\" cy=\"165\" r=\"5\" fill=\"#378add\" stroke=\"#85b7eb\" stroke-width=\"1\"/>
+  <circle cx=\"517\" cy=\"195\" r=\"4\" fill=\"#378add\"/>
+  <circle cx=\"555\" cy=\"185\" r=\"3\" fill=\"#378add\" opacity=\"0.6\"/>
+  <circle cx=\"555\" cy=\"140\" r=\"3\" fill=\"#378add\" opacity=\"0.6\"/>
+
+  <!-- You are here dot -->
+  <circle cx=\"514\" cy=\"230\" r=\"6\" fill=\"#378add\"/>
+  <circle cx=\"514\" cy=\"230\" r=\"10\" fill=\"none\" stroke=\"#378add\" stroke-width=\"1\" opacity=\"0.5\"/>
+  <text x=\"525\" y=\"243\" font-size=\"7\" fill=\"#85b7eb\">You</text>
+
+  <!-- Map legend -->
+  <rect x=\"484\" y=\"280\" width=\"160\" height=\"60\" rx=\"6\" fill=\"#0c1c30\" stroke=\"#185fa5\" stroke-width=\"0.3\"/>
+  <circle cx=\"497\" cy=\"295\" r=\"4\" fill=\"#378add\"/>
+  <text x=\"506\" y=\"298\" font-size=\"7\" fill=\"#85b7eb\">AR object (tap to preview)</text>
+  <circle cx=\"497\" cy=\"312\" r=\"5\" fill=\"#378add\" stroke=\"#85b7eb\" stroke-width=\"0.8\"/>
+  <text x=\"506\" y=\"315\" font-size=\"7\" fill=\"#85b7eb\">Current object in view</text>
+  <line x1=\"491\" y1=\"328\" x2=\"507\" y2=\"328\" stroke=\"#378add\" stroke-width=\"1.5\" stroke-dasharray=\"3 2\"/>
+  <text x=\"512\" y=\"331\" font-size=\"7\" fill=\"#85b7eb\">Suggested route</text>
+
+  <!-- Nearby object list -->
+  <text x=\"484\" y=\"356\" font-size=\"8\" fill=\"#185fa5\">Nearby objects</text>
+  <rect x=\"484\" y=\"362\" width=\"160\" height=\"28\" rx=\"6\" fill=\"#0c1c30\" stroke=\"#185fa5\" stroke-width=\"0.3\"/>
+  <circle cx=\"496\" cy=\"376\" r=\"3\" fill=\"#378add\"/>
+  <text x=\"504\" y=\"379\" font-size=\"8\" fill=\"#85b7eb\">Pillar capital</text>
+  <text x=\"622\" y=\"379\" text-anchor=\"end\" font-size=\"7\" fill=\"#378add\">12m</text>
+
+  <rect x=\"484\" y=\"394\" width=\"160\" height=\"28\" rx=\"6\" fill=\"#0c1c30\" stroke=\"#185fa5\" stroke-width=\"0.3\"/>
+  <circle cx=\"496\" cy=\"408\" r=\"3\" fill=\"#378add\" opacity=\"0.6\"/>
+  <text x=\"504\" y=\"411\" font-size=\"8\" fill=\"#85b7eb\">Fountain basin</text>
+  <text x=\"622\" y=\"411\" text-anchor=\"end\" font-size=\"7\" fill=\"#378add\">34m</text>
+
+  <rect x=\"484\" y=\"426\" width=\"160\" height=\"28\" rx=\"6\" fill=\"#0c1c30\" stroke=\"#185fa5\" stroke-width=\"0.3\"/>
+  <circle cx=\"496\" cy=\"440\" r=\"3\" fill=\"#378add\" opacity=\"0.5\"/>
+  <text x=\"504\" y=\"443\" font-size=\"8\" fill=\"#85b7eb\">Inscription tablet</text>
+  <text x=\"622\" y=\"443\" text-anchor=\"end\" font-size=\"7\" fill=\"#378add\">61m</text>
+
+  <rect x=\"484\" y=\"458\" width=\"160\" height=\"16\" rx=\"4\" fill=\"#185fa5\" opacity=\"0.15\"/>
+  <text x=\"564\" y=\"469\" text-anchor=\"middle\" font-size=\"7\" fill=\"#378add\">7 more objects on this route</text>
+
+  <!-- Tab bar -->
+  <rect x=\"476\" y=\"480\" width=\"185\" height=\"30\" rx=\"0\" fill=\"#0a1420\"/>
+  <rect x=\"476\" y=\"480\" width=\"185\" height=\"30\" rx=\"0\" style=\"border-radius:0 0 16px 16px\"/>
+  <circle cx=\"523\" cy=\"495\" r=\"3\" fill=\"#185fa5\" opacity=\"0.5\"/>
+  <text x=\"523\" y=\"507\" text-anchor=\"middle\" font-size=\"7\" fill=\"#378add\">Scan</text>
+  <circle cx=\"568\" cy=\"495\" r=\"3\" fill=\"#185fa5\" opacity=\"0.5\"/>
+  <text x=\"568\" y=\"507\" text-anchor=\"middle\" font-size=\"7\" fill=\"#378add\">Audio</text>
+  <circle cx=\"615\" cy=\"495\" r=\"3\" fill=\"#378add\"/>
+  <text x=\"615\" y=\"507\" text-anchor=\"middle\" font-size=\"7\" fill=\"#85b7eb\">Map</text>
+
+  <text x=\"568\" y=\"44\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--color-text-primary)\" font-weight=\"500\">Map tab</text>
+
+  <!-- Overall title -->
+  <text x=\"340\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" fill=\"var(--color-text-primary)\" font-weight=\"500\">Three core tabs — detailed content breakdown</text>
+</svg>
+`
+}ResponseContent rendered and shown to the user. Please do not duplicate the shown content in text because it's already visually represented.Response[This tool call rendered an interactive widget in the chat. The user can already see the result — do not repeat it in text or with another visualization tool.]
+Exact elements to design in Figma — per tab
+Timeline tab (purple theme)
+
+Top pill showing current era: "Viewing: Mughal era · 1640 CE"
+Large dashed zone showing the AR reconstruction (ghosted, semi-transparent ancient structure drawn over camera)
+3 quick-jump pills: Present · 1800s · 1600s — active one is filled, others are outlined
+A horizontal slider with tick marks at each era — dragging it cross-fades the camera view live
+Below the slider: a dark info card explaining what specifically changed in that era (not generic history — specific physical changes to the object in front of you)
+Color palette: deep indigo/purple backgrounds, lavender text, violet accents
+
+Audio tab (teal/green theme)
+
+"Now narrating" strip showing the stop number: Stop 3 of 9 — Eastern Corridor
+A waveform visualizer bar (animated bars showing audio playing)
+Three playback controls: skip back · play/pause · skip forward
+Live transcript panel — previous lines faded, current sentence highlighted in a teal-tinted row with a left accent bar, next lines faded below
+Language selector pills: EN · HI · FR · JP · + (tappable row)
+Speed control (1.0x) and Auto-advance toggle side by side
+A bottom nudge strip: "Walk forward — next stop 40m" that appears as you approach the next object
+
+Map tab (blue theme)
+
+A top-down site plan (custom, not Google Maps) showing building footprints of the heritage site
+Glowing blue dots at every AR anchor point on the map
+A dashed route line connecting them in the suggested walk order
+A pulsing "You are here" dot showing your live GPS position
+Below the map: "Nearby objects" list sorted by distance — object name on left, distance in meters on right
+Tapping any dot on the map shows a small preview card of that object (name, era, 1-line description) without leaving the map tab
